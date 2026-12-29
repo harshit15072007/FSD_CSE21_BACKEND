@@ -1,0 +1,14 @@
+{
+  "name": "fsd-workshop-experiments",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node workshop.test.cjs"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "graphql": "^16.11.0",
+    "graphql-http": "^1.22.0",
+    "mongodb": "^6.0.0"
+  }
+}

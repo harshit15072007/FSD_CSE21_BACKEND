@@ -17,3 +17,4 @@ PromiseOne
 .catch((error) => {
     console.log(error);
 });
+
